@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strix – cSploit alternative for Android: Nmap, Metasploit, Hydra on your phone</title>
+<meta name="description" content="Strix is a free, open-source cSploit alternative for rooted Android 10+ phones: host discovery, Nmap port scan, Hydra brute force, Metasploit, MITM and packet capture in one app.">
+<link rel="canonical" href="https://daboynb.github.io/strix/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Strix – cSploit alternative for Android">
+<meta property="og:description" content="Nmap, Metasploit, Hydra, Ettercap and tcpdump in one touch app for rooted Android phones. Free and open source (GPLv3).">
+<meta property="og:url" content="https://daboynb.github.io/strix/">
+<meta property="og:image" content="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/host-discovery.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Strix",
+"operatingSystem":"Android 10+","applicationCategory":"SecurityApplication",
+"description":"Open-source cSploit alternative for rooted Android: Nmap, Metasploit, Hydra, Ettercap, tcpdump.",
+"license":"https://www.gnu.org/licenses/gpl-3.0.html","url":"https://daboynb.github.io/strix/",
+"downloadUrl":"https://github.com/daboynb/strix/releases/latest",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+</script>
+</head>
+<body>
+<p class="donate"><a href="https://www.buymeacoffee.com/daboynb"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a></p>
+
+<header>
+  <img src="logo.svg" alt="Strix logo" width="120" height="120">
+  <h1>Strix</h1>
+  <p class="tagline">The modern <strong>cSploit alternative</strong> for Android.<br>A complete network security toolkit in your pocket.</p>
+  <p><a class="btn" href="https://github.com/daboynb/strix/releases/latest">Download the APK</a>
+     <a class="btn ghost" href="https://github.com/daboynb/strix">Source on GitHub</a></p>
+  <p class="req">Android 10+ · 64-bit ARM · Root (Magisk, KernelSU, APatch) · Free and open source (GPLv3)</p>
+</header>
+
+<main>
+<section>
+  <h2>Why Strix</h2>
+  <p><a href="https://github.com/cSploit/android">cSploit</a> was the reference pentest suite for Android, but it is no longer maintained and does not run on recent Android versions. Strix is a rewrite from scratch of the same ideas in Kotlin and Jetpack Compose, for today's phones.</p>
+  <p><strong>Nmap, Hydra, Ettercap, tcpdump and arpspoof come inside the app</strong>, and the full <strong>Metasploit Framework</strong> is one tap away. No terminal, no commands to remember.</p>
+</section>
+
+<section>
+  <h2>Features</h2>
+  <ul class="features">
+    <li><b>Host discovery</b> – every device on your Wi-Fi in seconds, with name, MAC and vendor</li>
+    <li><b>Port &amp; service scan</b> – Nmap: open ports, versions, OS, web title</li>
+    <li><b>Brute force</b> – Hydra for SSH, FTP, HTTP forms, SMB, RDP, MySQL, VNC and more</li>
+    <li><b>Exploits</b> – Metasploit on the phone: find modules, launch them, open sessions</li>
+    <li><b>Man-in-the-middle</b> – sniffer, DNS spoofing and connection kill (Ettercap, arpspoof)</li>
+    <li><b>Packet capture</b> – tcpdump with BPF filters</li>
+    <li><b>Packet forger</b> – custom TCP/UDP payloads, Wake-on-LAN</li>
+    <li><b>Traceroute, router check, Wi-Fi keygen</b> and a built-in log viewer</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/host-discovery.png" alt="Strix host discovery">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/port-scanner.png" alt="Strix Nmap port scanner">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/brute-force.png" alt="Strix Hydra brute force">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/exploit-finder.png" alt="Strix exploit finder">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/msf-shell.png" alt="Strix Metasploit shell session">
+    <img loading="lazy" src="https://raw.githubusercontent.com/daboynb/strix/main/strix/docs/screenshots/packet-capture.png" alt="Strix packet capture">
+  </div>
+</section>
+
+<section>
+  <h2>Install</h2>
+  <ol>
+    <li>Download the <code>.apk</code> from the <a href="https://github.com/daboynb/strix/releases/latest">latest release</a>.</li>
+    <li>Open it on the phone and allow installing apps from this source.</li>
+    <li>Start Strix and grant root access when your root manager asks.</li>
+  </ol>
+  <p>Tools and Metasploit update every week without reinstalling the app. Every package is signed and verified before it is installed.</p>
+</section>
+
+<section class="warn">
+  <p><strong>Use Strix only on networks and devices you own, or that you have written permission to test.</strong> Scanning or attacking systems without authorization is illegal in most countries.</p>
+</section>
+</main>
+
+<footer>
+  <p>Strix · GPLv3 · inspired by cSploit and dSploit · <a href="https://github.com/daboynb/strix/issues">Report a bug</a> · If it is useful to you, <a href="https://github.com/daboynb/strix">leave a star</a></p>
+</footer>
+</body>
+</html>
